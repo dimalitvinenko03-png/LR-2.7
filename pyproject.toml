@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinic_appointment_system"
+version = "1.0.0"
+authors = [
+    { name="Студент", email="student@vntu.edu.ua" }
+]
+description = "Консольний застосунок для запису на прийом до приватної клініки"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+clinic-system = "main:run_menu"
